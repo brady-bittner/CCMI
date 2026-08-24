@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- meta tags, stylesheets, and icon -->
+    <head>
+        <title>Home - Charlotte Chamber Music Initiative</title>
+        <meta name="description" content="3135 Project">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="icon" href="siteIcon.png" type="image/png">
+    </head>
+
+    <body>
+        <!-- navigation bar -->
+        <header>Charlotte Chamber Music Initiative</header>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="our-mission.html">Our Mission</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="contact-us.html">Contact Us</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="events.html">Events</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <!-- Slideshow -->
+            <div class="slideshow-container">
+                <img class="slides" src="orchestra_2022.jpg" alt="Image 1">
+                <img class="slides" src="homeImage2.jpg" alt="Image 2">
+                <img class="slides" src="robinson.jpg" alt="Image 3">
+        
+                <!-- Next and previous buttons -->
+                <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+        
+            <!-- Dots for imageindication -->
+            <div class="dots">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+            <!-- Script for slideshow -->
+            <script src="home.js"></script>
+
+            <!-- Home page text content -->
+            <h2 class="centered">Welcome to the Charlotte Chamber Music Initiative!</h2>
+            <p class="centered">We are a nonprofit organization dedicated to bringing the joy and healing power of live chamber music to nursing homes, hospitals, and communities in need across Charlotte, NC. Our mission is to share the transformative experience of music with those who may not have regular access to the arts, fostering connection, inspiration, and comfort. Through our performances, we strive to uplift spirits, create meaningful moments, and strengthen the bonds of community. Join us in our mission to make the beauty of music accessible to all.</p>
+            <div class="centered"><a href="our-mission.html" class="button">Our Mission</a></div>
+
+            <!-- links and descriptions for other pages -->
+            <div class="button-container">
+                <div class="button-item">
+                    <p>Want to help support the performing arts? Consider donating to our organization.</p>
+                    <div><a href="donate.html" class="button">Donate</a></div>
+                </div>
+            
+                <div class="button-item">
+                    <p>Want to reach out to our team? Book a performance at your establishment or event!</p>
+                    <div><a href="contact-us.html" class="button">Contact Us</a></div>
+                </div>
+            
+                <div class="button-item">
+                    <p>View our photo and video gallery! See our past performances and watch our performances live!</p>
+                    <div><a href="media.html" class="button">Media</a></div>
+                </div>
+            
+                <div class="button-item">
+                    <p>View our event calendar! See upcoming performances and special events!</p>
+                    <div><a href="events.html" class="button">Events</a></div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- footer -->
+        <footer>
+            <p>&copy; 2024 Charlotte Chamber Music Initiative. All rights reserved.</p>
+            <a href="https://www.instagram.com/emiilyyschmidt/" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/emily.schmidt.12914216" target="_blank">Facebook</a>
+            <a href="https://www.linkedin.com/in/emily-schmidt-bb9315265/" target="_blank">LinkedIn</a>
+        </footer>
+
+    </body>
+
+    
+
+</html>
